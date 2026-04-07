@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Comapny Attendance Submission App</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="style.css">
+    </style>
+</head>
+
+<body>
+    <h2 id="heading"><button>Home</button>Attendance Submission App</h2>
+
+    <video id="video" autoplay playsinline></video>
+
+    <div id="div">
+        <label for="">Camera:</label><br>
+        <select id="camera_select">
+            <option>Front Camera</option>
+            <option>Back Camera</option>
+        </select>
+        <br>
+
+        <label for="dept_select">Department:</label><br>
+        <select id="dept_select">
+            <option>IT</option>
+            <option>Cleaning</option>
+            <option>Marketing</option>
+            <option>Administration</option>
+            <option>Finance</option>
+            <option>Human Resource</option>
+        </select>
+
+        <div class="work-section">
+            <label for="">Work:</label><br>
+            <label class="select">Work Start <input type="radio" name="work"></label>
+            <label class="select">Work End <input type="radio" name="work"></label>
+        </div>
+    </div>
+
+    <canvas id="canvas"></canvas>
+    <div id="output"></div>
+
+    <button id="capture">Capture Attendance</button>
+
+    
+</body>
+<script src="script.js"></script>
+
+</html>
